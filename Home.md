@@ -14,9 +14,9 @@ CutPick은 긴 영상에서 사용자가 원하는 주제와 메시지에 적합
 
 | 문서 | 내용 |
 | --- | --- |
-| [Architecture & Core Features](https://github.com/K-Video-Editing-AI-Assistant/K-Video-Editing-AI-Assistant-Backend/wiki/Architecture-and-Core-Features) | 전체 시스템 아키텍처와 주요 기능 |
+| [Architecture & Core Features](Architecture-and-Core-Features) | 전체 시스템 아키텍처와 주요 기능 |
 | [Troubleshooting](Troubleshooting) | 프로젝트 공통 성능 최적화와 기술적 문제 해결 |
-| [Performance & Mentoring](https://github.com/K-Video-Editing-AI-Assistant/K-Video-Editing-AI-Assistant-Backend/wiki/Performance-and-Mentoring) | 성능 평가 및 멘토링 반영 |
+| [Performance & Mentoring](Performance-and-Mentoring) | 성능 평가 및 멘토링 반영 |
 
 - [Frontend Repository](https://github.com/K-Video-Editing-AI-Assistant/K-Video-Editing-AI-Assistant-Frontend)
 - [Backend Wiki](https://github.com/K-Video-Editing-AI-Assistant/K-Video-Editing-AI-Assistant-Backend/wiki)
