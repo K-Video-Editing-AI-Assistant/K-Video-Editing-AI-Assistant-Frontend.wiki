@@ -162,4 +162,4 @@ Whisper를 무료 호스팅에서 실행할 때 메모리 제한으로 모델을
 
 각 수치는 서로 다른 단계 또는 측정 기록에 해당하므로 단순 합산할 수 없습니다. 운영 서버의 성능을 보장하지 않으며, 영상 길이·모델·환경 및 반복 횟수에 따른 추가 검증이 필요합니다.
 
-[← Home](Home) · [Performance & Mentoring](https://github.com/K-Video-Editing-AI-Assistant/K-Video-Editing-AI-Assistant-Backend/wiki/Performance-and-Mentoring)
+[← Home](Home) · [Performance & Mentoring](Performance-and-Mentoring)
